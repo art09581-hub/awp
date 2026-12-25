@@ -1,0 +1,120 @@
+{
+  "asset" : {
+    "version" : "\"2.0\"",
+    "generator" : "3D-Coat GLTF exporter at http:\\3d-coat.com"
+  },
+  "scene" : 0,
+  "scenes" : [
+    {
+      "name" : "Scene",
+      "nodes" : [0]
+    }
+  ],
+  "nodes" : [
+    {
+      "name" : "renderMesh1",
+      "mesh" : 0,
+      "matrix" : [1.00000000,0.00000000,0.00000000,0.00000000,0.00000000,1.00000000,0.00000000,0.00000000,0.00000000,0.00000000,1.00000000,0.00000000,0.00000000,0.00000000,0.00000000,1.00000000]
+    }
+  ],
+  "meshes" : [
+    {
+      "name" : "renderMesh1",
+      "primitives" : [
+        {
+          "mode" : 4,
+          "indices" : 4,
+          "material" : 0,
+          "attributes" : {
+            "POSITION" : 0,
+            "NORMAL" : 1,
+            "TANGENT" : 2,
+            "TEXCOORD_0" : 3
+          }
+        }
+      ]
+    }
+  ],
+  "materials" : [
+    {
+      "name" : "default",
+      "pbrMetallicRoughness" : {
+        "metallicFactor" : 1.000000,
+        "roughnessFactor" : 1.000000,
+        "baseColorFactor" : [1.00000000,1.00000000,1.00000000,1.00000000]
+      }
+    }
+  ],
+  "accessors" : [
+    {
+      "bufferView" : 0,
+      "componentType" : 5126,
+      "count" : 33786,
+      "normalized" : true,
+      "min" : [-2.78209591,-1.55389118,-12.88850117],
+      "max" : [1.66852188,8.94286633,40.76742935],
+      "type" : "VEC3"
+    },
+    {
+      "bufferView" : 1,
+      "componentType" : 5126,
+      "count" : 33786,
+      "normalized" : true,
+      "type" : "VEC3"
+    },
+    {
+      "bufferView" : 2,
+      "componentType" : 5126,
+      "count" : 33786,
+      "normalized" : true,
+      "type" : "VEC4"
+    },
+    {
+      "bufferView" : 3,
+      "componentType" : 5126,
+      "count" : 33786,
+      "normalized" : true,
+      "type" : "VEC2"
+    },
+    {
+      "bufferView" : 4,
+      "componentType" : 5125,
+      "count" : 119307,
+      "normalized" : false,
+      "type" : "SCALAR"
+    }
+  ],
+  "bufferViews" : [
+    {
+      "buffer" : 0,
+      "byteOffset" : 0,
+      "byteLength" : 405432
+    },
+    {
+      "buffer" : 0,
+      "byteOffset" : 405432,
+      "byteLength" : 405432
+    },
+    {
+      "buffer" : 0,
+      "byteOffset" : 810864,
+      "byteLength" : 540576
+    },
+    {
+      "buffer" : 0,
+      "byteOffset" : 1351440,
+      "byteLength" : 270288
+    },
+    {
+      "buffer" : 0,
+      "byteOffset" : 1621728,
+      "byteLength" : 477228
+    }
+  ],
+  "buffers" : [
+    {
+      "byteLength" : 2098956,
+      "uri" : "C:\\Users\\Лизавета\\Desktop\\awp\\ВЕРСИЯ1.bin"
+    }
+  ]
+}
